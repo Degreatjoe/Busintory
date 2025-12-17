@@ -1,0 +1,176 @@
+/* CSS Variables for Brand Colors */
+:root {
+    --c-green: #043915;      /* Deep Forest Green (Primary) - Background for Hero/Final CTA */
+    --c-orange: #F28500;     /* Tangerine (Accent) - Primary Button/Accent Text */
+    --c-yellow: #FFFD8F;     /* Pale Yellow (Secondary Accent) - Used for Text on Dark Green */
+    --c-white: #ffffff;
+    --c-gray-light: #f7f7f7;
+    --c-gray-dark: #1f2937;
+    --c-text-med: #4b5563;
+    --c-text-dark: #374151;
+    --max-width: 1280px;
+}
+
+/* --- Global Styles --- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--c-gray-light);
+    color: var(--c-text-dark);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: color 0.3s, transform 0.3s;
+}
+
+.container {
+    max-width: var(--max-width);
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 1rem; /* px-4 */
+    padding-right: 1rem; /* px-4 */
+}
+
+/* --- Header / Navigation Bar --- */
+.header {
+    background-color: var(--c-white);
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 50;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+}
+.logo{
+    max-width: 100px;
+}
+.logo img{
+    max-width: 100%;
+    height: auto;
+}
+
+.logo-text {
+    font-size: 1.875rem; /* text-3xl */
+    font-weight: 700; /* font-bold */
+    color: var(--c-green);
+    letter-spacing: -0.025em; /* tracking-tight */
+}
+
+.nav-links {
+    display: none; /* hidden on mobile */
+    gap: 2rem; /* space-x-8 */
+    color: var(--c-green);
+    font-weight: 500;
+}
+
+.nav-links a:hover {
+    color: var(--c-orange);
+}
+
+/* Call to Action Button in Header */
+.header-cta {
+    padding: 0.5rem 1.25rem; /* px-5 py-2 */
+    font-size: 0.875rem; /* text-sm */
+    font-weight: 600; /* font-semibold */
+    color: var(--c-white);
+    background-color: var(--c-green);
+    border-radius: 0.5rem; /* rounded-lg */
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+.header-cta:hover {
+    background-color: var(--c-orange);
+    transform: scale(1.05);
+}
+
+
+
+/* --- Footer --- */
+.footer {
+    background-color: var(--c-gray-dark);
+    color: var(--c-white);
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+    text-align: center;
+    font-size: 0.875rem; /* text-sm */
+}
+
+.footer-brand {
+    margin-bottom: 1rem;
+}
+.footer-brand span {
+    font-size: 1.125rem; /* text-lg */
+    font-weight: 700;
+    color: var(--c-orange);
+}
+
+.footer-links a {
+    margin: 0 1rem;
+}
+.footer-links a:hover {
+    color: var(--c-orange);
+}
+
+/* --- Media Queries (Responsiveness) --- */
+
+/* sm: - Small devices (640px and up) */
+@media (min-width: 640px) {
+    .hero-cta-group {
+        flex-direction: row;
+        gap: 1rem; /* space-x-4 */
+        margin-left: 0;
+        margin-right: 0;
+    }
+    .hero-title {
+        font-size: 3.75rem; /* sm:text-6xl */
+    }
+}
+
+/* md: - Medium devices (768px and up) */
+@media (min-width: 768px) {
+    .nav-links {
+        display: flex; /* md:flex */
+    }
+    .hero-title {
+        font-size: 4.5rem; /* md:text-7xl */
+    }
+    .hero-section {
+        padding-top: 8rem; /* md:pt-32 */
+        padding-bottom: 10rem; /* md:pb-40 */
+    }
+    .features-grid {
+        grid-template-columns: repeat(2, 1fr); /* md:grid-cols-2 */
+    }
+}
+
+/* lg: - Large devices (1024px and up) */
+@media (min-width: 1024px) {
+    .about-grid {
+        flex-direction: row;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr); /* lg:grid-cols-2 */
+        gap: 4rem;
+    }
+    .about-text {
+        margin-bottom: 0; /* lg:mb-0 */
+    }
+    .features-grid {
+        grid-template-columns: repeat(4, 1fr); /* lg:grid-cols-4 */
+    }
+    .final-cta-section h2 {
+        font-size: 3rem; /* sm:text-5xl */
+    }
+}

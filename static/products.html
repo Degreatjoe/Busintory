@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Management</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" as="style">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="static/styles/base.css">
+    <link rel="stylesheet" href="static/styles/pdm.css">
+    <link rel="icon" href="static/images/busintory-logo.svg" type="image/png">
+    <script defer src="static/scripts/pdm.js"></script>
+</head>
+<body>
+
+<header class="header">
+    <div class="container header-content">
+        <a href="static/index.html" class="logo-link">
+            <div class="logo"><img src="static/images/blogo.svg" alt="Busintory Logo"></div>
+        </a>
+
+        <nav class="nav-links">
+            <a href="#">Features</a>
+            <a href="#">Our Mission</a>
+            <a href="#">Pricing</a>
+            <a href="#">Contact</a>
+        </nav>
+
+        <a href="#" class="header-cta">Start Free Trial</a>
+    </div>
+</header>
+
+<main class="container" style="display: flex; gap: 2rem; margin-top: 2rem;">
+    <!-- Left Panel: Product List + Search/Add -->
+    <div class="left-panel" style="flex: 1;">
+        <span id="count"></span>
+        <div class="search-add" style="display: flex; gap: 0.5rem; margin-bottom: 1rem;">
+            <input type="text" id="search" placeholder="Search product..." style="flex: 1;">
+            <button id="addProductBtn">+ Add Product</button>
+        </div>
+
+        <div class="product-list" id="productList">
+            <!-- Products will be dynamically added here -->
+        </div>
+    </div>
+
+    <!-- Right Panel: Live Editor -->
+    <div class="right-panel" style="flex: 1; background-color: #fff; padding: 1rem; border-radius: 0.5rem; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+        <h2 id="editorTitle">Product Editor</h2>
+        <form id="editorForm" style="display: flex; flex-direction: column; gap: 0.5rem;">
+            <input type="text" id="productName" placeholder="Product Name" required>
+            <input type="number" id="productPrice" placeholder="Product Price" required>
+            <textarea id="productDescription" placeholder="Product Description"></textarea>
+            <div style="display: flex; gap: 0.5rem; margin-top: 0.5rem;">
+                <button type="submit" id="saveBtn">Save</button>
+                <button type="button" id="cancelBtn">Cancel</button>
+            </div>
+        </form>
+        <p id="editorHint">Select a product on the left to edit, or click "Add Product".</p>
+    </div>
+</main>
+
+<footer class="footer">
+    <div class="container">
+        <div class="footer-brand">
+            <span>BUSINTORY</span> &copy; 2024. All rights reserved.
+        </div>
+        <div class="footer-links">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+            <a href="#">Support</a>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>

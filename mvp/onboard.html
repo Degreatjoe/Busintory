@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Great Joseph">
+    <meta name="description" content="Onboarding page for BUSINTORY app">
+    <link rel="stylesheet" href="styles/onboard.css">
+    <title> Onboarding</title>
+</head>
+<body>
+    <header>
+        <h1>Onboard Page</h1>
+    </header>
+    <main>
+        <section>
+            <h2>welcome!</h2>
+            <p>lets set up your store.</p>
+            <button>Get Started</button>
+        </section>
+        <section style="display: none;">
+            <h2>Create Your Account</h2>
+            <form>
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password" required>
+
+                <button type="submit">Sign Up</button>
+            </form>
+        </section>
+        <section>
+            <h2>Set Up Your Store</h2>
+            <form>
+                <fieldset>
+                    <legend>Store Details:</legend>
+
+                    <label for="store-name">Store Name:</label>
+                    <input type="text" id="store-name" name="store-name" required>
+
+                    <label for="store-manager">Manager's Name</label>
+                    <input type="text" id="store-manager" name="store-manager" required>
+
+                    <label for="store-address">Store Address:</label>
+                    <input type="text" id="store-address" name="store-address">
+
+                    <label for="store-phone">Store Phone Number:</label>
+                    <input type="tel" id="store-phone" name="store-phone">
+
+                </fieldset>
+                
+                
+                <fieldset>
+                    <legend>Products Type:</legend>
+
+                    <input type="checkbox" id="grains" name="products-type" value="grains">
+                    <label for="grains">Grains & Staples (Rice, Beans, Maize, Gari, Yam)</label><br>
+
+                    <input type="checkbox" id="provisions" name="products-type" value="provisions">
+                    <label for="provisions">Provisions (Biscuit, Pure Water, Noodles, Sugar, Oil)</label><br>
+
+                    <input type="checkbox" id="drinks" name="products-type" value="drinks">
+                    <label for="drinks">Drinks & Beverages (Soft Drinks, Malt, Zobo, Juice)</label><br>
+
+                    <input type="checkbox" id="phones" name="products-type" value="phones">
+                    <label for="phones">Phones & Accessories (Smartphones, Chargers, Earphones)</label><br>
+
+                    <input type="checkbox" id="fashion" name="products-type" value="fashion">
+                    <label for="fashion">Fashion & Clothing (Ankara, Shoes, Bags, Jewelry)</label><br>
+
+                    <input type="checkbox" id="beauty" name="products-type" value="beauty">
+                    <label for="beauty">Beauty & Personal Care (Creams, Hair Products, Perfumes, Makeup)</label><br>
+
+                    <input type="checkbox" id="medicine" name="products-type" value="medicine">
+                    <label for="medicine">Medicine & Health (Pharmacy, Chemist, Vitamins, First Aid)</label><br>
+
+                    <input type="checkbox" id="agro" name="products-type" value="agro">
+                    <label for="agro">Agro Products (Vegetables, Fruits, Poultry, Fish, Eggs)</label><br>
+
+                    <input type="checkbox" id="electronics" name="products-type" value="electronics">
+                    <label for="electronics">Electronics & Gadgets (TVs, Radios, Laptops, Speakers)</label><br>
+
+                    <input type="checkbox" id="furniture" name="products-type" value="furniture">
+                    <label for="furniture">Home & Furniture (Beds, Chairs, Kitchenware, Appliances)</label><br>
+
+                    <input type="checkbox" id="auto" name="products-type" value="auto">
+                    <label for="auto">Automobile & Spare Parts (Car Batteries, Tyres, Oils, Car Accessories)</label><br>
+
+                    <input type="checkbox" id="stationery" name="products-type" value="stationery">
+                    <label for="stationery">Stationery & Office Supplies (Books, Pens, Notebooks, Bags)</label><br>
+
+                    <input type="checkbox" id="others" name="products-type" value="others">
+                    <label for="others">Others</label><br>
+                </fieldset>
+
+                
+
+                <button type="submit">Create Store</button>
+            </form>
+        </section>
+        
+    </main>
+    <footer>
+        <p>&copy; 2024 BUSINTORY. All rights reserved.</p>  
+    </footer>
+</body>
+</html>
